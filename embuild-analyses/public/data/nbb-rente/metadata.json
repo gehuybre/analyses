@@ -8,8 +8,8 @@
   "minRate": 1.33,
   "maxRate": 3.6,
   "observationCount": 140,
-  "fetchedAt": "2026-10-19T04:30:55Z",
-  "responseSha256": "be7e74002c771dae13a676acd9c3f22a30e1949fe8999dc5bf598d15ae84b327",
+  "fetchedAt": "2026-10-26T04:32:13Z",
+  "responseSha256": "d4d747b899e79cfddf726aaeee9f38a59824488586458818e61fc3fb15d981c4",
   "series": {
     "frequency": "M",
     "item": "R_N",
