@@ -1,9 +1,9 @@
 {
   "url": "https://nsidisseminate-stat.nbb.be/rest/data/BE2,DF_MIR,1.0/M.R_N.2250.A2C.A_P.Z.Z?startPeriod=2015-01&dimensionAtObservation=AllDimensions",
-  "latest_period": "2026-09",
-  "source_publication_date": "2026-09-30",
-  "latest_rate": 3.59,
-  "response_sha256": "31d8c5015e01693afc5c507b918621f741751deb8a4129d2745f5f42b81b0832",
-  "fetched_at": "2026-11-30T04:22:55Z",
-  "observation_count": 141
+  "latest_period": "2026-10",
+  "source_publication_date": "2026-10-31",
+  "latest_rate": 3.67,
+  "response_sha256": "82eb003ad44ab7e4beb54155f956faa5bbff41c5ce71e2a68b5220011073da34",
+  "fetched_at": "2026-12-07T04:22:21Z",
+  "observation_count": 142
 }
